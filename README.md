@@ -2,9 +2,13 @@
 
 ASCER Karaoke receives singer requests by QR code, finds versions from your library and the shared catalogue, and prepares an MP4 you can drag into DJ software.
 
-## Download the latest preview
+## Download ASCER Karaoke 0.1.5 Preview
 
-Open the latest preview and choose **Windows x64**, **Apple Silicon Mac**, or **Intel Mac** under **Assets**. The same page lists release notes and SHA-256 checksums. [Latest downloads](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+- [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
+- [Mac with Apple Silicon](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
+- [Mac with Intel](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
+
+[Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 
 For online creation, select **Online processing** in **Settings → Creator processing**. In **Create**, choose the original audio and select **Create karaoke online**.
 
@@ -12,4 +16,4 @@ For new local karaoke, choose **Local processing** under **Settings → Creator 
 
 ## User guide
 
-The wiki covers setup, screenshots, troubleshooting and video walkthroughs. [ASCER Karaoke user guide](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki)
+[Install and connect your libraries](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki#install-and-connect-libraries) or open the [full user guide](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki) for screenshots, video walkthroughs and troubleshooting.
