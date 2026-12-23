@@ -4,11 +4,13 @@ ASCER Karaoke receives singer requests by QR code, finds versions from your libr
 
 ## Download ASCER Karaoke 0.1.5 Preview
 
-- [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
+- [Windows x64 test installer](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5-windows-test/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
 - [Mac with Apple Silicon](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
 - [Mac with Intel](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
 
-[Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+[Windows test notes and checksum](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5-windows-test) · [Mac release notes and checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+
+Already have a karaoke collection? [Add your local karaoke folder](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki#add-your-local-karaoke-folder).
 
 For online creation, select **Online processing** in **Settings → Creator processing**. In **Create**, choose the original audio and select **Create karaoke online**.
 
