@@ -5,7 +5,7 @@ ASCER Karaoke receives singer requests by QR code, finds versions from your libr
 ## Download ASCER Karaoke
 
 - [Windows x64 installer (0.1.6)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.6/ASCER-Karaoke-0.1.6-Windows-x64-Setup.exe)
-- [Mac with Apple Silicon (0.1.5)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
+- [Mac with Apple Silicon (0.1.6)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.6/ASCER-Karaoke-0.1.6-Apple-Silicon-Mac.zip)
 - [Mac with Intel (0.1.5)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
 
 [Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.6) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
