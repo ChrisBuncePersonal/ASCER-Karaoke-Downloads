@@ -2,13 +2,15 @@
 
 ASCER Karaoke receives singer requests by QR code, finds versions from your library and the shared catalogue, and prepares an MP4 you can drag into DJ software.
 
-## Download ASCER Karaoke 0.1.5 Preview
+## Download ASCER Karaoke
 
-- [Windows x64 test installer](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5-windows-test/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
-- [Mac with Apple Silicon](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
-- [Mac with Intel](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
+- [Windows x64 installer (0.1.6)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.6/ASCER-Karaoke-0.1.6-Windows-x64-Setup.exe)
+- [Mac with Apple Silicon (0.1.5)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
+- [Mac with Intel (0.1.5)](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
 
-[Windows test notes and checksum](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5-windows-test) · [Mac release notes and checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+[Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.6) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+
+Already installed? [Update ASCER Karaoke](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki#update-ascer-karaoke) from **Settings → Application updates**. If you have 0.1.5 or earlier, use the download above for this update.
 
 Already have a karaoke collection? [Add your local karaoke folder](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki#add-your-local-karaoke-folder).
 
