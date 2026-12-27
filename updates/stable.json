@@ -1,0 +1,18 @@
+{
+  "version": "0.1.5",
+  "releasePage": "https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5",
+  "downloads": {
+    "windows-x64": {
+      "url": "https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe",
+      "sha256": "5e82bd54d0ed2e2fbdd5805b8fca410ae96280cdf15850178478bcdc98c8c5a1"
+    },
+    "macos-arm64": {
+      "url": "https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip",
+      "sha256": "1fba8427129cf116f213316123f9e9e8409a16ed4865c130acffe13ebd1b5c3b"
+    },
+    "macos-x64": {
+      "url": "https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip",
+      "sha256": "36531ceff64b9fc863b55480215f8a43dc1ff285e5bbea58ad798afebf2131a6"
+    }
+  }
+}
